@@ -1,6 +1,7 @@
-function validerNom(nom) { 
-return true; 
-} 
-if (typeof module !== "undefined" && module.exports) { 
-module.exports = { validerNom }; 
+function validerNom(nom) {
+  return true;
+}
+
+if (typeof module !== "undefined" && module.exports) {
+  module.exports = { validerNom };
 }
